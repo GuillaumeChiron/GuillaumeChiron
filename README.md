@@ -4,7 +4,7 @@
 
 **Software Developer · Python · Django · Vue.js**
 
-Développeur logiciel en formation, je conçois des applications web et des API REST.  
+Développeur logiciel, je conçois des applications web et des API REST.  
 Je m'intéresse particulièrement au développement backend, à l'architecture logicielle et à la qualité du code.
 
 [LinkedIn](https://www.linkedin.com/in/guillaume-chiron-a308a7256/) · [Email](mailto:guillaumechiron4@gmail.com)
